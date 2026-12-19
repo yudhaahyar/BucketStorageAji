@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <title>Bucket Storage</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="term">
+      <div class="titlebar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <h1 class="ttl">bucket-storage <span>- cloud console</span></h1>
+        <span class="live">online</span>
+      </div>
+      <nav class="tabs" aria-label="Daftar bucket">
+        <ul id="blist"></ul>
+        <button class="btn pri" id="newB">+ bucket baru</button>
+      </nav>
+      <div class="cmdbar">
+        <label class="search">
+          <span class="prompt">grep -ri</span>
+          <input
+            id="q"
+            type="search"
+            placeholder="nama file / folder..."
+            aria-label="Cari nama"
+            autocomplete="off"
+          />
+        </label>
+      </div>
+      <section class="panel" id="main"></section>
+      <footer class="statusbar">
+        <span id="total"></span>
+        <span class="meter"><i id="meter"></i></span>
+      </footer>
+    </div>
+    <input type="file" id="file" multiple hidden accept=".pdf,.docx,.xlsx,.jpg,.jpeg" />
+    <dialog id="dlg">
+      <form method="dialog" id="dform">
+        <h3 id="dt"></h3>
+        <div id="db"></div>
+        <div class="err" id="de"></div>
+        <div class="btns">
+          <button type="button" class="btn" id="dc">Batal</button>
+          <button type="submit" class="btn pri" id="dok"></button>
+        </div>
+      </form>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <script src="js/samples.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
